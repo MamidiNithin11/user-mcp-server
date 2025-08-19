@@ -1,0 +1,100 @@
+[
+  {
+    "id": 101,
+    "name": "Alice Johnson",
+    "email": "alice.johnson@example.com",
+    "address": "42 Green Street, London",
+    "phone": "+44-7711-223344"
+  },
+  {
+    "id": 102,
+    "name": "Rahul Sharma",
+    "email": "rahul.sharma@example.in",
+    "address": "B-201, MG Road, Bangalore",
+    "phone": "+91-9876543210"
+  },
+  {
+    "id": 103,
+    "name": "Sophia Martinez",
+    "email": "sophia.martinez@example.com",
+    "address": "15 Sunset Blvd, Los Angeles, CA",
+    "phone": "+1-213-555-7842"
+  },
+  {
+    "id": 104,
+    "name": "Liam O'Connor",
+    "email": "liam.oconnor@example.ie",
+    "address": "Apartment 12, Dublin City Centre",
+    "phone": "+353-85-123-4567"
+  },
+  {
+    "id": 105,
+    "name": "Hiroshi Tanaka",
+    "email": "hiroshi.tanaka@example.jp",
+    "address": "3-2-1 Shibuya, Tokyo",
+    "phone": "+81-90-1234-5678"
+  },
+  {
+    "id": 106,
+    "name": "Emily Brown",
+    "email": "emily.brown@example.com",
+    "address": "88 King Street, Sydney",
+    "phone": "+61-412-345-678"
+  },
+  {
+    "id": 107,
+    "name": "Ahmed Khalid",
+    "email": "ahmed.khalid@example.ae",
+    "address": "Palm Jumeirah, Dubai",
+    "phone": "+971-50-987-6543"
+  },
+  {
+    "id": 108,
+    "name": "Maria Rossi",
+    "email": "maria.rossi@example.it",
+    "address": "Via Roma 22, Milan",
+    "phone": "+39-345-678-9012"
+  },
+  {
+    "id": 109,
+    "name": "David Miller",
+    "email": "david.miller@example.com",
+    "address": "101 Broadway, New York, NY",
+    "phone": "+1-646-555-9012"
+  },
+  {
+    "id": 110,
+    "name": "Chen Wei",
+    "email": "chen.wei@example.cn",
+    "address": "88 Nanjing Road, Shanghai",
+    "phone": "+86-138-0011-2233"
+  },
+  {
+    "id": 11,
+    "name": "dannykumar",
+    "email": "nany@gmail.com",
+    "address": "usa",
+    "phone": "12345678907"
+  },
+  {
+    "id": 12,
+    "name": "John Smith",
+    "email": "john.smith@example.com",
+    "address": "123 Main Street, Anytown, ST 12345",
+    "phone": "555-123-4567"
+  },
+  {
+    "id": 13,
+    "name": "Alice",
+    "email": "alice@example.com",
+    "address": "123 Street",
+    "phone": "111-222-3333"
+  },
+  {
+    "id": 14,
+    "name": "Alice Johnson",
+    "email": "alice.johnson@example.com",
+    "address": "42 Sunset Blvd, Los Angeles, CA",
+    "phone": "+1-555-123-4567"
+  }
+]
